@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+      <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<body class="bg-gray-500">
+    <style>
+ .options button { display: block; margin: 5px 0; padding: 10px;margin-left: 30px;   width: 200px; background-color: black; color: white; }
+.question {padding-left: 20px; color: black; }
+</style>
+
+    <div id="quiz-container">
+    <div class="rounded-full bg-black w-[80px] h-[50px] text-white ml-8 pl-4 pt-2"   id="timer">Time: </div>
+    <div class="question" id="question"></div>
+    <div class="options" id="options"></div>
+</div>
+
+<div id="score"></div>
+
+<script src="quiz.js"></script>
+</body>
+</html>
